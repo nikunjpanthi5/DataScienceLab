@@ -1,4 +1,4 @@
-# Learner Labs — Data Science
+# Learner Labs — Data Science Course
 
 **Program:** Bachelor of Information Technology (BIT)  
 **Semester:** 7th Semester  
